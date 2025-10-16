@@ -1,0 +1,15 @@
+{
+  "name": "ai-financial-coach",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/*", "services/*"],
+  "scripts": {
+    "dev": "docker compose up --build",
+    "down": "docker compose down -v",
+    "build": "docker compose build",
+    "fmt": "prettier -w ."
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  }
+}
